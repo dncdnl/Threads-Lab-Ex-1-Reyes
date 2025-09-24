@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace Threads_Lab_Ex_1_Reyes
 {
-    public partial class Form1 : Form
+    public partial class frmBasicThread : Form
     {
-        public Form1()
+        public frmBasicThread()
         {
             InitializeComponent();
         }
