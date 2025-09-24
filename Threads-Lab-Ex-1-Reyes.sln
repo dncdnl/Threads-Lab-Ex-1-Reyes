@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Threads-Lab-Ex-1-Reyes", "Threads-Lab-Ex-1-Reyes\Threads-Lab-Ex-1-Reyes.csproj", "{7AA4178F-270D-424C-9379-45BD36608973}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7AA4178F-270D-424C-9379-45BD36608973}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7AA4178F-270D-424C-9379-45BD36608973}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7AA4178F-270D-424C-9379-45BD36608973}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7AA4178F-270D-424C-9379-45BD36608973}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2EF5989D-C2CA-45A1-9CCB-BBCF3D930AAA}
+	EndGlobalSection
+EndGlobal
