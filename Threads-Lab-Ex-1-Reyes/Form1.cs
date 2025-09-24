@@ -28,6 +28,21 @@ namespace Threads_Lab_Ex_1_Reyes
             Thread ThreadA = new Thread(MyThreadClass.Thread1);
             Thread ThreadB = new Thread(MyThreadClass.Thread1);
 
+            //Giving names to the threads
+            ThreadA.Name = "Thread A Process";
+            ThreadB.Name = "Thread B Process";
+
+            //Threads are started
+            ThreadA.Start();
+            ThreadB.Start();
+
+            //Threads are joined
+            ThreadA.Join();
+            ThreadB.Join();
+
+            //Displaying a message after the threads are done executing
+            Console.WriteLine("-End of Thread-");
+            lblThread.Text = "-End of Thread-";
         }
     }
 }
